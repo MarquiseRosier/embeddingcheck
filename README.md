@@ -10,7 +10,7 @@ is an embed, but
 
 `video:    http foo bar` looks interesting, but doesn't work either.
 
-## Link + Image-Style Embeds
+## Link + Image-Style Embeds ONLY CAR BASED ONES
 
 [![Audi R8](http://img.youtube.com/vi/KOxbO0EI4MA/0.jpg)](https://www.youtube.com/watch?v=KOxbO0EI4MA "Audi R8")
 
